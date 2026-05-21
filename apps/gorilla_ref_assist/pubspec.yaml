@@ -1,0 +1,71 @@
+name: gorilla_ref_assist
+description: Gorilla Ref Assist - Voice-assisted referee event logger.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # =========================
+  # STATE MANAGEMENT
+  # =========================
+  flutter_riverpod: ^2.6.1
+
+  # =========================
+  # ROUTING
+  # =========================
+  go_router: ^16.0.0
+
+  # =========================
+  # DATABASE
+  # =========================
+  drift: ^2.28.1
+  sqlite3_flutter_libs: ^0.5.39
+  path_provider: ^2.1.5
+  path: ^1.9.1
+
+  # =========================
+  # SPEECH TO TEXT
+  # =========================
+  speech_to_text: ^7.2.0
+
+  # =========================
+  # LOCALIZATION
+  # =========================
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+  # =========================
+  # PDF / EXPORT
+  # =========================
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  share_plus: ^11.0.0
+
+  # =========================
+  # UTILITIES
+  # =========================
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+  # =========================
+  # DRIFT GENERATOR
+  # =========================
+  drift_dev: ^2.28.1
+  build_runner: ^2.5.4
+
+flutter:
+  uses-material-design: true
