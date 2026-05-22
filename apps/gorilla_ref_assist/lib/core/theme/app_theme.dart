@@ -30,7 +30,7 @@ class AppTheme {
 
     elevatedButtonTheme: ElevatedButtonThemeData(
       style: ElevatedButton.styleFrom(
-        backgroundColor: AppColors.surface,
+        backgroundColor: const Color(0xFF1A1A22),
         foregroundColor: AppColors.primaryGold,
 
         elevation: 0,
@@ -43,9 +43,9 @@ class AppTheme {
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(22),
           side: const BorderSide(
-            color: AppColors.primaryGold,
-            width: 2,
-          ),
+  color: Color(0xFFE6C068),
+  width: 2.2,
+),
         ),
 
         textStyle: const TextStyle(
